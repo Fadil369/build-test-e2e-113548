@@ -1,0 +1,6 @@
+name = "build-starter"
+main = "src/index.ts"
+compatibility_date = "2026-08-14"
+
+# This deploys to YOUR Cloudflare account, not BrainSAIT's.
+# Run `wrangler login` once, then `npm run deploy`.
